@@ -2,7 +2,7 @@
 
 ![Elden Ring Nightreign Seamless Co-op, Rune Multiplier & Trainer Banner](./assets/hero.svg)
 
-### [**⬇ Open Elden Ring Nightreign Seamless Co-op, Rune Multiplier & Trainer (v2.6.0) Release Notes & 15-Second Setup Guide (`https://gemilangteknologi.com/r/elden-ring-nightreign-trainer`)**](https://gemilangteknologi.com/r/elden-ring-nightreign-trainer)
+### [**⬇ Open Elden Ring Nightreign Seamless Co-op, Rune Multiplier & Trainer (v2.6.0) Release Notes & 15-Second Setup Guide (`https://solihome.ge/r/elden-ring-nightreign-trainer`)**](https://solihome.ge/r/elden-ring-nightreign-trainer)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
